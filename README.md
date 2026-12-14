@@ -61,7 +61,7 @@ Essa regra reduz a necessidade de preenchimento manual e mantém um padrão no r
 
 <img width="917" height="762" alt="Cadastro login" src="https://github.com/user-attachments/assets/a628a2bd-1c7a-42bb-8bc1-889722610c67" />
 
-### Tela de consulta das solicitações
+### Tela das solicitações
 
 <img width="964" height="793" alt="novasolicitacaocomponenteforge" src="https://github.com/user-attachments/assets/acb0ba36-4cb2-49ff-87c0-1466beecca88" />
 
